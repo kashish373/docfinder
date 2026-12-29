@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocFinder</title>
+<style>
+  body { font: 16px/1.55 system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1c2430; }
+  form { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1rem 0; }
+  input, button { font: inherit; padding: .5rem .75rem; }
+  #q { flex: 1; min-width: 200px; }
+  li { margin: .3rem 0; }
+  article { border-top: 1px solid #d5dbe3; padding: 1rem 0; }
+  .source { font-weight: 600; color: #22577a; }
+  mark { background: #ffe89a; }
+  #status { min-height: 1.5rem; }
+</style>
+</head>
+<body>
+<h1>DocFinder</h1>
+<p>Upload notes or PDFs, ask a question, and see the passages that match, with their source.</p>
+<form id="upload"><input type="file" id="file" accept=".pdf,.txt,.md" required aria-label="Document"><button>Upload</button></form>
+<ul id="docs"></ul>
+<form id="search"><input id="q" placeholder="Ask a question" maxlength="500" required aria-label="Question"><button>Search</button></form>
+<p id="status" role="status"></p>
+<div id="results"></div>
+<script src="app.js"></script>
+</body>
+</html>
